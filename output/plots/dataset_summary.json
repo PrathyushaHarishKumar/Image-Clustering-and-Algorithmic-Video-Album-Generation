@@ -1,0 +1,64 @@
+{
+  "n_images": 250,
+  "image_size": {
+    "width_min": 183,
+    "width_max": 600,
+    "width_mean": 421.624,
+    "height_min": 149,
+    "height_max": 600,
+    "height_mean": 370.236
+  },
+  "file_size_kb": {
+    "min": 7.005859375,
+    "max": 134.80859375,
+    "mean": 54.42156640625
+  },
+  "mean_rgb": [
+    122.32563947322264,
+    114.47078339156033,
+    101.6462779763955
+  ],
+  "top_label_prefixes": [
+    [
+      "Abyssinian",
+      8
+    ],
+    [
+      "American_Bulldog",
+      8
+    ],
+    [
+      "American_Pit_Bull_Terrier",
+      8
+    ],
+    [
+      "Basset_Hound",
+      8
+    ],
+    [
+      "Beagle",
+      8
+    ],
+    [
+      "Bengal",
+      8
+    ],
+    [
+      "Birman",
+      8
+    ],
+    [
+      "Bombay",
+      8
+    ],
+    [
+      "Boxer",
+      8
+    ],
+    [
+      "British_Shorthair",
+      8
+    ]
+  ],
+  "n_unique_label_prefixes": 32
+}

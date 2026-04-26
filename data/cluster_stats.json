@@ -1,0 +1,486 @@
+{
+  "0": {
+    "size": 27,
+    "dominant_prefixes": [
+      [
+        "Birman",
+        8
+      ],
+      [
+        "Persian",
+        8
+      ],
+      [
+        "Ragdoll",
+        7
+      ],
+      [
+        "Maine_Coon",
+        4
+      ]
+    ],
+    "visual": {
+      "brightness": 0.4870043726247111,
+      "saturation": 0.35215529454664324,
+      "hue_mean": 0.2121738364483233,
+      "warmth": 0.11491132196733173,
+      "edge_density": 0.07164365993500858,
+      "mean_rgb": [
+        119.91037508655253,
+        106.27643422218688,
+        90.60798798488294
+      ]
+    },
+    "ranked_paths": [
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Birman_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Ragdoll_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Ragdoll_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Ragdoll_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Birman_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Ragdoll_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Birman_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Ragdoll_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Birman_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Persian_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Ragdoll_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Maine_Coon_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Persian_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Birman_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Birman_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Persian_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Persian_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Persian_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Persian_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Birman_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Persian_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Maine_Coon_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Maine_Coon_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Persian_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Maine_Coon_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Birman_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Ragdoll_000.jpg"
+    ],
+    "centroid_sim_top": 0.5865290760993958,
+    "centroid_sim_mean": 0.5069512724876404
+  },
+  "1": {
+    "size": 32,
+    "dominant_prefixes": [
+      [
+        "American_Bulldog",
+        8
+      ],
+      [
+        "American_Pit_Bull_Terrier",
+        8
+      ],
+      [
+        "Boxer",
+        8
+      ],
+      [
+        "German_Shorthaired",
+        8
+      ]
+    ],
+    "visual": {
+      "brightness": 0.4970441733506342,
+      "saturation": 0.3272702787890557,
+      "hue_mean": 0.267762279592546,
+      "warmth": 0.08456346576554492,
+      "edge_density": 0.13781503208961707,
+      "mean_rgb": [
+        117.55492916566135,
+        112.56585257829269,
+        95.99124539544742
+      ]
+    },
+    "ranked_paths": [
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Bulldog_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Bulldog_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Bulldog_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Bulldog_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Boxer_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Boxer_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Bulldog_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Boxer_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Boxer_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Pit_Bull_Terrier_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Pit_Bull_Terrier_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Boxer_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Bulldog_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Pit_Bull_Terrier_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Boxer_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Boxer_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Bulldog_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Pit_Bull_Terrier_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\German_Shorthaired_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Pit_Bull_Terrier_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\German_Shorthaired_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\German_Shorthaired_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Pit_Bull_Terrier_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Pit_Bull_Terrier_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Bulldog_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\German_Shorthaired_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\German_Shorthaired_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\American_Pit_Bull_Terrier_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Boxer_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\German_Shorthaired_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\German_Shorthaired_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\German_Shorthaired_005.jpg"
+    ],
+    "centroid_sim_top": 0.49800950288772583,
+    "centroid_sim_mean": 0.40043580532073975
+  },
+  "2": {
+    "size": 53,
+    "dominant_prefixes": [
+      [
+        "Abyssinian",
+        8
+      ],
+      [
+        "Bengal",
+        8
+      ],
+      [
+        "Bombay",
+        8
+      ],
+      [
+        "British_Shorthair",
+        8
+      ],
+      [
+        "Egyptian_Mau",
+        8
+      ]
+    ],
+    "visual": {
+      "brightness": 0.5311171535720265,
+      "saturation": 0.24735617372256835,
+      "hue_mean": 0.2882954621510313,
+      "warmth": 0.05950392118073127,
+      "edge_density": 0.11348406111713617,
+      "mean_rgb": [
+        128.4339852200171,
+        121.83751421981752,
+        113.26048531893063
+      ]
+    },
+    "ranked_paths": [
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Abyssinian_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bombay_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\British_Shorthair_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\British_Shorthair_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Russian_Blue_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Russian_Blue_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bengal_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\British_Shorthair_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\British_Shorthair_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Russian_Blue_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Russian_Blue_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bombay_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bengal_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Maine_Coon_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bengal_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Egyptian_Mau_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Russian_Blue_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bombay_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\British_Shorthair_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bengal_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Maine_Coon_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Russian_Blue_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bombay_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\British_Shorthair_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Russian_Blue_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Abyssinian_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Abyssinian_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Maine_Coon_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bengal_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\British_Shorthair_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Abyssinian_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Egyptian_Mau_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bombay_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Egyptian_Mau_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Abyssinian_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bengal_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\British_Shorthair_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bombay_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bengal_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Egyptian_Mau_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Abyssinian_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Abyssinian_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Russian_Blue_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bombay_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bengal_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Ragdoll_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Bombay_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Egyptian_Mau_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Maine_Coon_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Egyptian_Mau_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Egyptian_Mau_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Egyptian_Mau_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Abyssinian_003.jpg"
+    ],
+    "centroid_sim_top": 0.5514238476753235,
+    "centroid_sim_mean": 0.45136013627052307
+  },
+  "3": {
+    "size": 32,
+    "dominant_prefixes": [
+      [
+        "Great_Pyrenees",
+        8
+      ],
+      [
+        "Leonberger",
+        8
+      ],
+      [
+        "Newfoundland",
+        8
+      ],
+      [
+        "Saint_Bernard",
+        8
+      ]
+    ],
+    "visual": {
+      "brightness": 0.49116950810922644,
+      "saturation": 0.26765109376637153,
+      "hue_mean": 0.28160885643143296,
+      "warmth": 0.06809523250549708,
+      "edge_density": 0.13311940847284126,
+      "mean_rgb": [
+        118.83647990834052,
+        115.67319615422187,
+        101.47219561943878
+      ]
+    },
+    "ranked_paths": [
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Great_Pyrenees_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Leonberger_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Great_Pyrenees_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Great_Pyrenees_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Leonberger_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Leonberger_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Newfoundland_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Leonberger_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Great_Pyrenees_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Newfoundland_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Great_Pyrenees_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Saint_Bernard_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Leonberger_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Leonberger_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Great_Pyrenees_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Newfoundland_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Leonberger_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Saint_Bernard_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Saint_Bernard_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Newfoundland_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Saint_Bernard_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Saint_Bernard_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Saint_Bernard_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Leonberger_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Newfoundland_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Great_Pyrenees_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Newfoundland_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Great_Pyrenees_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Newfoundland_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Saint_Bernard_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Newfoundland_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Saint_Bernard_004.jpg"
+    ],
+    "centroid_sim_top": 0.5036091804504395,
+    "centroid_sim_mean": 0.43171724677085876
+  },
+  "4": {
+    "size": 61,
+    "dominant_prefixes": [
+      [
+        "Basset_Hound",
+        8
+      ],
+      [
+        "Beagle",
+        8
+      ],
+      [
+        "English_Cocker_Spaniel",
+        8
+      ],
+      [
+        "English_Setter",
+        8
+      ],
+      [
+        "Havanese",
+        8
+      ]
+    ],
+    "visual": {
+      "brightness": 0.488501452073766,
+      "saturation": 0.30502332460143383,
+      "hue_mean": 0.27052435085504667,
+      "warmth": 0.09803419990159122,
+      "edge_density": 0.1336986132597949,
+      "mean_rgb": [
+        120.48187640266453,
+        108.40667685410233,
+        95.48315542775879
+      ]
+    },
+    "ranked_paths": [
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Cocker_Spaniel_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Beagle_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Setter_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Cocker_Spaniel_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Basset_Hound_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Cocker_Spaniel_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Basset_Hound_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Setter_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Cocker_Spaniel_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Setter_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Setter_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Basset_Hound_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Setter_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Havanese_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Cocker_Spaniel_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Havanese_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Setter_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Basset_Hound_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Beagle_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Havanese_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Cocker_Spaniel_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Setter_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Basset_Hound_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Cocker_Spaniel_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Basset_Hound_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Beagle_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Beagle_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Beagle_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Basset_Hound_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Basset_Hound_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Beagle_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Beagle_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Havanese_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pug_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Scottish_Terrier_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Beagle_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Japanese_Chin_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Setter_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Havanese_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\English_Cocker_Spaniel_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Havanese_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Havanese_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Scottish_Terrier_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pug_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Havanese_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Scottish_Terrier_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Scottish_Terrier_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pug_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Scottish_Terrier_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Scottish_Terrier_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Japanese_Chin_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Shiba_Inu_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pug_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pug_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Shiba_Inu_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pug_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Scottish_Terrier_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pug_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pug_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Miniature_Pinscher_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Scottish_Terrier_000.jpg"
+    ],
+    "centroid_sim_top": 0.2842549681663513,
+    "centroid_sim_mean": 0.22432968020439148
+  },
+  "5": {
+    "size": 45,
+    "dominant_prefixes": [
+      [
+        "Chihuahua",
+        8
+      ],
+      [
+        "Keeshond",
+        8
+      ],
+      [
+        "Pomeranian",
+        8
+      ],
+      [
+        "Samoyed",
+        8
+      ],
+      [
+        "Miniature_Pinscher",
+        7
+      ]
+    ],
+    "visual": {
+      "brightness": 0.5180728338215389,
+      "saturation": 0.27450024851170035,
+      "hue_mean": 0.3071752478225471,
+      "warmth": 0.07005346146781304,
+      "edge_density": 0.12139692243383686,
+      "mean_rgb": [
+        124.95353274171636,
+        119.43082272666658,
+        107.08990006742404
+      ]
+    },
+    "ranked_paths": [
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pomeranian_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pomeranian_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pomeranian_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pomeranian_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pomeranian_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pomeranian_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pomeranian_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Pomeranian_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Chihuahua_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Samoyed_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Keeshond_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Keeshond_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Keeshond_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Samoyed_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Japanese_Chin_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Chihuahua_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Chihuahua_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Keeshond_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Keeshond_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Samoyed_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Keeshond_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Samoyed_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Chihuahua_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Keeshond_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Chihuahua_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Samoyed_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Chihuahua_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Keeshond_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Miniature_Pinscher_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Chihuahua_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Japanese_Chin_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Japanese_Chin_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Miniature_Pinscher_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Miniature_Pinscher_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Miniature_Pinscher_001.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Miniature_Pinscher_003.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Samoyed_004.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Samoyed_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Samoyed_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Miniature_Pinscher_006.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Japanese_Chin_002.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Miniature_Pinscher_000.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Japanese_Chin_007.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Chihuahua_005.jpg",
+      "C:\\Users\\prath\\OneDrive\\Desktop\\Desktop Folders\\UMBC Masters Courses\\Spring 2026\\SENG AI Agent Compting\\HW5\\data\\images\\Japanese_Chin_000.jpg"
+    ],
+    "centroid_sim_top": 0.40913012623786926,
+    "centroid_sim_mean": 0.2954341173171997
+  }
+}
